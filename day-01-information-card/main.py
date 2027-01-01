@@ -1,0 +1,13 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+college = input("Enter your college: ")
+course = input("Enter your course: ")
+favorite_language = input("Enter your favourite programming language: ")
+
+print("\n===== MY INFORMATION CARD =====")
+print("Name:", name)
+print("Age:", age)
+print("College:", college)
+print("Course:", course)
+print("favorite_language:", favorite_language)
+print("===============================")
